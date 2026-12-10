@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta name="theme-color" content="#080d17">
+  <meta name="description" content="INFINITY LIFE — Your World. Your Life. Your Story.">
+
+  <title>INFINITY LIFE | Enter Your World</title>
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/main.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <div id="app">
+
+    <div id="loading-screen">
+      <div class="loading-content">
+        <div class="brand-mark">IL</div>
+        <h1>INFINITY <span>LIFE</span></h1>
+        <p>YOUR WORLD. YOUR LIFE. YOUR STORY.</p>
+        <div class="loading-track">
+          <div id="loading-progress"></div>
+        </div>
+        <p id="loading-status">INITIALIZING WORLD...</p>
+      </div>
+    </div>
+
+    <main id="main-menu" class="screen hidden">
+
+      <header class="top-bar">
+        <div class="brand">
+          <span class="brand-icon">IL</span>
+          <span>INFINITY <strong>LIFE</strong></span>
+        </div>
+        <button id="settings-button" class="icon-button" aria-label="Settings">⚙</button>
+      </header>
+
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">AN UNLIMITED WORLD</span>
+          <h1>LIVE YOUR<br><span>OWN STORY.</span></h1>
+          <p>Explore. Discover. Build your legacy.</p>
+          <button id="play-button" class="primary-button">
+            ENTER WORLD <span>→</span>
+          </button>
+        </div>
+        <div class="hero-overlay"></div>
+      </section>
+
+      <section class="menu-section">
+        <div class="section-heading">
+          <span>YOUR WORLD</span>
+          <span class="muted">V1.0</span>
+        </div>
+
+        <div class="menu-grid">
+          <button class="menu-card" data-action="continue">
+            <span class="card-icon">▶</span>
+            <strong>CONTINUE</strong>
+            <small>Resume your journey</small>
+          </button>
+
+          <button class="menu-card" data-action="new-game">
+            <span class="card-icon">✦</span>
+            <strong>NEW GAME</strong>
+            <small>Begin a new life</small>
+          </button>
+
+          <button class="menu-card" data-action="character">
+            <span class="card-icon">♙</span>
+            <strong>CHARACTER</strong>
+            <small>Your identity</small>
+          </button>
+
+          <button class="menu-card" data-action="marketplace">
+            <span class="card-icon">◇</span>
+            <strong>MARKETPLACE</strong>
+            <small>Explore the economy</small>
+          </button>
+        </div>
+      </section>
+
+      <footer class="menu-footer">
+        <span>INFINITY LIFE</span>
+        <span>AN OPEN-WORLD EXPERIENCE</span>
+      </footer>
+
+    </main>
+
+    <section id="game-screen" class="screen hidden">
+      <div id="game-container"></div>
+
+      <div class="game-hud">
+        <div class="hud-top">
+          <div class="player-info">
+            <strong>PLAYER</strong>
+            <span id="player-status">EXPLORING</span>
+          </div>
+          <button id="pause-button" class="icon-button">Ⅱ</button>
+        </div>
+
+        <div class="game-location">
+          <span>WORLD LOCATION</span>
+          <strong id="location-name">OPEN WORLD</strong>
+        </div>
+
+        <div id="mobile-controls" class="mobile-controls">
+          <div id="joystick-zone" class="joystick-zone">
+            <div id="joystick" class="joystick">
+              <span></span>
+            </div>
+          </div>
+
+          <div class="action-controls">
+            <button id="camera-button" class="action-button">CAM</button>
+            <button id="jump-button" class="action-button">JUMP</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="pause-menu" class="overlay-menu hidden">
+        <div class="overlay-panel">
+          <h2>PAUSED</h2>
+          <button id="resume-button" class="primary-button">RESUME GAME</button>
+          <button id="exit-button" class="secondary-button">MAIN MENU</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="settings-screen" class="screen hidden">
+      <div class="simple-panel">
+        <button class="back-button" data-back>← BACK</button>
+        <h2>SETTINGS</h2>
+
+        <label>
+          Graphics quality
+          <select id="graphics-quality">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+
+        <label>
+          Camera perspective
+          <select id="camera-mode">
+            <option value="third">Third person</option>
+            <option value="first">First person</option>
+          </select>
+        </label>
+
+        <button id="save-settings" class="primary-button">SAVE SETTINGS</button>
+      </div>
+    </section>
+
+    <section id="feature-screen" class="screen hidden">
+      <div class="simple-panel">
+        <button class="back-button" data-back>← BACK</button>
+        <h2 id="feature-title">FEATURE</h2>
+        <p id="feature-description"></p>
+        <p class="muted">This feature will be developed in a future milestone.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+
+</body>
+</html>
