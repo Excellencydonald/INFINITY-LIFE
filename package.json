@@ -1,0 +1,19 @@
+
+{
+  "name": "infinity-life",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INFINITY LIFE - An immersive 3D open-world life simulation.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  }
+}
