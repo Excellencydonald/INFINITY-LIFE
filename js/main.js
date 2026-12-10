@@ -885,3 +885,11 @@ function initializeGame() {
 }
 
 initializeGame();
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("/sw.js")
+      .then(() => console.log("INFINITY LIFE offline support ready"))
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
