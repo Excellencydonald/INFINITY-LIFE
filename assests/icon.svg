@@ -1,0 +1,116 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102e50"/>
+      <stop offset="55%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#020610"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#55efff"/>
+      <stop offset="100%" stop-color="#1765ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#829bb9"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect width="512" height="512" rx="75"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="75" fill="url(#bg)"/>
+
+  <g clip-path="url(#frame)">
+    <!-- Battlefield sky -->
+    <circle cx="260" cy="180" r="185" fill="#0873c5" opacity=".12"/>
+
+    <!-- Distant city -->
+    <g fill="#102c49" stroke="#247bb4" stroke-width="2">
+      <path d="M0 300V230h35v70h17V190h42v110h18V220h43v80h18V170h45v130h18V220h43v80h18V185h43v115h18V230h42v70h40v100H0z"/>
+    </g>
+
+    <g fill="#47dfff" opacity=".8">
+      <path d="M65 210h8v12h-8zm17 0h8v12h-8zm-17 25h8v12h-8zm135-42h8v12h-8zm17 0h8v12h-8zm-17 26h8v12h-8zm110-20h8v12h-8zm17 0h8v12h-8z"/>
+    </g>
+
+    <!-- Helicopter -->
+    <g fill="#07182b" stroke="#49cfff" stroke-width="3">
+      <path d="M320 105h78l20 15-15 18h-77l-24-15z"/>
+      <path d="M397 110l46-12-8 25-38 8z"/>
+      <path d="M338 98h100M386 97v-12"/>
+      <path d="M352 138l-8 13h50l-8-13"/>
+    </g>
+
+    <!-- Parachute silhouettes -->
+    <path d="M80 100q30-45 60 0q-30-15-60 0z"
+          fill="#164c7c" stroke="#49dfff" stroke-width="2"/>
+    <path d="M110 100l-8 35m8-35l8 35" stroke="#49dfff" stroke-width="2"/>
+
+    <!-- Soldier helmet -->
+    <path d="M162 205q0-120 94-120t94 120v26H162z"
+          fill="#111e30" stroke="#4387bd" stroke-width="5"/>
+    <path d="M179 185q7-75 77-75t77 75z"
+          fill="#243d58" stroke="#7796b5" stroke-width="4"/>
+
+    <!-- Helmet visor -->
+    <path d="M174 178q82-40 164 0l-12 49q-70 31-140 0z"
+          fill="#061a30" stroke="url(#cyan)" stroke-width="5"/>
+    <path d="M190 188q66-27 132 0l-9 24q-57 20-114 0z"
+          fill="#0879c4" opacity=".7"/>
+
+    <!-- Face mask -->
+    <path d="M183 225q73 28 146 0l-14 63-59 30-59-30z"
+          fill="#0a1726" stroke="#3c6385" stroke-width="4"/>
+
+    <!-- Neck and body armor -->
+    <path d="M105 460q7-143 67-175l47-25h76l47 25q60 32 67 175z"
+          fill="#101e30" stroke="#347eb5" stroke-width="5"/>
+    <path d="M180 285l76 37 76-37 23 175H157z"
+          fill="#1b3048" stroke="#557a9b" stroke-width="3"/>
+
+    <!-- Tactical vest panels -->
+    <path d="M202 326h108v84H202z"
+          fill="#09192b" stroke="#3884b9" stroke-width="3"/>
+    <path d="M218 344h76v9h-76zm0 22h76v8h-76z"
+          fill="#3288c1"/>
+
+    <!-- Fictional shoulder infinity insignia -->
+    <path d="M112 337c20-27 40-27 60 0s40 27 60 0"
+          fill="none" stroke="url(#cyan)" stroke-width="9"
+          stroke-linecap="round" filter="url(#glow)"/>
+
+    <!-- Stylized non-detailed equipment silhouette -->
+    <path d="M330 292l15-8 77 42-12 19-78-38z"
+          fill="#050b14" stroke="#6384a1" stroke-width="3"/>
+
+    <!-- Glowing infinity emblem -->
+    <path d="M145 260c35-55 70-55 111 0s76 55 111 0-76-55-111 0-76 55-111 0z"
+          fill="none" stroke="url(#cyan)" stroke-width="11"
+          stroke-linecap="round" filter="url(#glow)"/>
+
+    <!-- Title plate -->
+    <path d="M35 390l35-24h372l35 24-24 110H59z"
+          fill="#030b18" stroke="url(#cyan)" stroke-width="5"/>
+
+    <text x="256" y="437" text-anchor="middle"
+          font-family="Arial,sans-serif" font-size="43"
+          font-weight="900" letter-spacing="1"
+          fill="url(#silver)">INFINITY</text>
+
+    <text x="256" y="480" text-anchor="middle"
+          font-family="Arial,sans-serif" font-size="38"
+          font-weight="900" letter-spacing="7"
+          fill="url(#cyan)">LIFE</text>
+  </g>
+
+  <rect x="7" y="7" width="498" height="498" rx="78"
+        fill="none" stroke="url(#cyan)" stroke-width="6"/>
+</svg>
